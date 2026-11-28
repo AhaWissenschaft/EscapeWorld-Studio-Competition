@@ -1,0 +1,238 @@
+.studio-help {
+  --help-ray: #fbbf24;
+  --help-sensor: #6ee7b7;
+  color: var(--text-secondary, #cbd5e1);
+  line-height: 1.58;
+  overflow-wrap: anywhere;
+}
+
+.studio-help-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.studio-help-nav a {
+  border: 1px solid var(--border-strong, #334155);
+  border-radius: 0.5rem;
+  padding: 0.3rem 0.65rem;
+  color: var(--accent-blue, #93c5fd);
+  text-decoration: none;
+}
+
+.studio-help-nav a:hover {
+  background: var(--panel-hover, #1e2534);
+  text-decoration: underline;
+}
+
+.studio-help :is(a, summary):focus-visible {
+  outline: 2px solid var(--accent-blue, #93c5fd);
+  outline-offset: 2px;
+}
+
+.studio-help section {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  scroll-margin-top: 0.75rem;
+  border-top: 1px solid var(--border-strong, #334155);
+}
+
+.studio-help h3 {
+  margin-bottom: 0.4rem;
+  font-size: 1.2rem;
+}
+
+.studio-help :is(h3, strong, b, kbd, summary) {
+  color: var(--text, #f1f5f9);
+}
+
+.studio-help :is(ul, ol) {
+  margin-block: 0.5rem;
+  padding-inline-start: 1.45rem;
+}
+
+.studio-help li + li {
+  margin-top: 0.5rem;
+}
+
+.studio-help .studio-help-steps li + li {
+  margin-top: 0.8rem;
+}
+
+.studio-help .studio-help-steps li::marker {
+  color: var(--accent-blue, #93c5fd);
+  font-weight: 700;
+}
+
+.studio-help details {
+  margin-top: 0.55rem;
+  border: 1px solid var(--border-strong, #334155);
+  border-radius: 0.6rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--panel-elevated, #171c28);
+}
+
+.studio-help summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.studio-help kbd {
+  padding: 0.08rem 0.3rem;
+  border: 1px solid var(--border-strong, #334155);
+  border-radius: 0.25rem;
+  background: var(--panel-elevated, #171c28);
+  white-space: nowrap;
+}
+
+.studio-help-optics {
+  display: grid;
+  grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  max-width: 42rem;
+  margin-block: 0.7rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border-strong, #334155);
+  border-radius: 0.75rem;
+  background: var(--panel-elevated, #171c28);
+}
+
+.studio-help-optics figcaption {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.studio-help-plan {
+  position: relative;
+  aspect-ratio: 8 / 6;
+  overflow: hidden;
+  border: 1px solid #465572;
+  border-radius: 0.35rem;
+  background-color: #111827;
+  background-image: linear-gradient(#28354a 1px, transparent 1px),
+    linear-gradient(90deg, #28354a 1px, transparent 1px);
+  background-size: 12.5% 16.667%;
+}
+
+.studio-help-plan span {
+  position: absolute;
+}
+
+.studio-help-ray {
+  background: var(--help-ray);
+}
+
+.studio-help-ray-in {
+  top: 25%;
+  left: 12.5%;
+  width: 25%;
+  height: 2px;
+  transform: translateY(-50%);
+}
+
+.studio-help-ray-out {
+  top: 25%;
+  left: 37.5%;
+  height: 75%;
+  width: 2px;
+  transform: translateX(-50%);
+}
+
+.studio-help-source,
+.studio-help-mirror,
+.studio-help-sensor {
+  top: 25%;
+  left: 37.5%;
+  transform: translate(-50%, -50%);
+}
+
+.studio-help-source {
+  left: 12.5%;
+  width: 0.5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--help-ray);
+}
+
+.studio-help-mirror {
+  width: 17%;
+  height: 3px;
+  border-radius: 2px;
+  background: #dbeafe;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.studio-help-sensor {
+  display: grid;
+  width: 1.35rem;
+  aspect-ratio: 1;
+  place-content: center;
+  border: 1px solid var(--help-sensor);
+  border-radius: 50%;
+  background: #142d2b;
+  color: var(--help-sensor);
+  font-size: 0.69rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.studio-help-sensor-a {
+  top: 50%;
+}
+
+.studio-help-sensor-b {
+  top: 73.333%;
+}
+
+.studio-help-result {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-block: 0.65rem;
+}
+
+.studio-help-result div {
+  flex: 1 1 8.5rem;
+  border: 1px solid var(--border-strong, #334155);
+  border-radius: 0.45rem;
+  background: var(--panel-elevated, #171c28);
+  padding: 0.4rem 0.55rem;
+}
+
+.studio-help-result dd {
+  color: var(--text, #f1f5f9);
+  font-weight: 600;
+}
+
+.studio-help-circuit {
+  margin-block: 0.7rem 0.25rem;
+}
+
+.studio-help-circuit-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.45rem;
+  color: var(--help-sensor);
+}
+
+.studio-help-circuit-flow span:nth-child(odd) {
+  border: 1px solid #387567;
+  border-radius: 0.35rem;
+  padding: 0.2rem 0.45rem;
+  background: #142d2b;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .studio-help-optics {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.55rem;
+  }
+
+  .studio-help-plan {
+    width: min(100%, 14rem);
+  }
+}

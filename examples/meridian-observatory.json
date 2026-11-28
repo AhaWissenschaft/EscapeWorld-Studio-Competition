@@ -1,0 +1,412 @@
+{
+  "schemaVersion": "2.5.0",
+  "worldRooms": [
+    {
+      "id": "meridian-observatory",
+      "title": "Meridian Observatory",
+      "theme": "observatory",
+      "w": 8,
+      "d": 6,
+      "h": 3,
+      "modules": [
+        {
+          "kind": "module",
+          "id": "optical-source",
+          "type": "beam",
+          "catalogId": "cat-beam-emitter",
+          "name": "Optical source",
+          "x": 1,
+          "y": 1.5,
+          "z": 0,
+          "w": 0.45,
+          "d": 0.45,
+          "h": 1.15,
+          "angle": 0,
+          "evidenceGrade": "Schätzung",
+          "specs": {
+            "powerW": 8
+          }
+        },
+        {
+          "kind": "module",
+          "id": "planar-mirror",
+          "type": "mirror",
+          "catalogId": "cat-mirror-precision",
+          "name": "Plane mirror",
+          "x": 3,
+          "y": 1.5,
+          "z": 0,
+          "w": 1.15,
+          "d": 0.15,
+          "h": 2,
+          "angle": 45,
+          "evidenceGrade": "Schätzung",
+          "specs": {
+            "powerW": 0
+          }
+        },
+        {
+          "kind": "module",
+          "id": "optical-receiver-a",
+          "type": "photo_sensor",
+          "catalogId": "cat-optical-sensor",
+          "name": "Optical receiver pair A",
+          "x": 3,
+          "y": 3,
+          "z": 0.975,
+          "w": 0.08,
+          "d": 0.05,
+          "h": 0.05,
+          "angle": 0,
+          "evidenceGrade": "Schätzung",
+          "specs": {
+            "powerW": 1
+          }
+        },
+        {
+          "kind": "module",
+          "id": "optical-receiver-b",
+          "type": "photo_sensor",
+          "catalogId": "cat-optical-sensor",
+          "name": "Optical receiver pair B",
+          "x": 3,
+          "y": 4.4,
+          "z": 0.975,
+          "w": 0.08,
+          "d": 0.05,
+          "h": 0.05,
+          "angle": 0,
+          "evidenceGrade": "Schätzung",
+          "specs": {
+            "powerW": 1
+          }
+        },
+        {
+          "kind": "module",
+          "id": "status-indicator",
+          "type": "puzzle",
+          "catalogId": "cat-puzzle-console",
+          "name": "Status indicator",
+          "x": 0.21,
+          "y": 0.18,
+          "z": 1.15,
+          "w": 0.18,
+          "d": 0.12,
+          "h": 0.1,
+          "angle": 0,
+          "evidenceGrade": "Schätzung",
+          "specs": {
+            "powerW": 3
+          }
+        },
+        {
+          "kind": "module",
+          "id": "control-relay",
+          "type": "relay",
+          "catalogId": "cat-electrical-relay",
+          "name": "Control relay",
+          "x": 0.195,
+          "y": 0.16,
+          "z": 0.95,
+          "w": 0.15,
+          "d": 0.08,
+          "h": 0.06,
+          "angle": 0,
+          "evidenceGrade": "Schätzung",
+          "specs": {
+            "powerW": 2
+          }
+        },
+        {
+          "kind": "module",
+          "id": "puzzle-lock",
+          "type": "mag_lock",
+          "catalogId": "cat-puzzle-maglock",
+          "name": "Puzzle lock",
+          "x": 0.21,
+          "y": 0.145,
+          "z": 0.75,
+          "w": 0.18,
+          "d": 0.05,
+          "h": 0.08,
+          "angle": 0,
+          "evidenceGrade": "Schätzung",
+          "specs": {
+            "powerW": 6
+          }
+        }
+      ],
+      "obstacles": [
+        {
+          "kind": "obstacle",
+          "id": "observatory-bookcase-0",
+          "catalogId": "cat-furniture-bookcase",
+          "name": "Bookcase",
+          "x": 0.23,
+          "y": 3.1,
+          "z": 0,
+          "angle": 90,
+          "w": 0.95,
+          "d": 0.34,
+          "h": 1.8
+        },
+        {
+          "kind": "obstacle",
+          "id": "observatory-bookcase-1",
+          "catalogId": "cat-furniture-bookcase",
+          "name": "Bookcase",
+          "x": 0.23,
+          "y": 4.12,
+          "z": 0,
+          "angle": 90,
+          "w": 0.95,
+          "d": 0.34,
+          "h": 1.8
+        },
+        {
+          "kind": "obstacle",
+          "id": "observatory-armchair-2",
+          "catalogId": "cat-furniture-armchair",
+          "name": "Reading armchair",
+          "x": 1.45,
+          "y": 4.7,
+          "z": 0,
+          "angle": -25,
+          "w": 0.76,
+          "d": 0.83,
+          "h": 0.9
+        },
+        {
+          "kind": "obstacle",
+          "id": "observatory-table-3",
+          "catalogId": "cat-furniture-table",
+          "name": "Dining table",
+          "x": 5.05,
+          "y": 2.7,
+          "z": 0,
+          "angle": 0,
+          "w": 1.6,
+          "d": 0.82,
+          "h": 0.75
+        },
+        {
+          "kind": "obstacle",
+          "id": "observatory-chair-4",
+          "catalogId": "cat-furniture-chair",
+          "name": "Wooden chair",
+          "x": 5.03,
+          "y": 3.56,
+          "z": 0,
+          "angle": 0,
+          "w": 0.46,
+          "d": 0.49,
+          "h": 0.88
+        },
+        {
+          "kind": "obstacle",
+          "id": "observatory-chest-5",
+          "catalogId": "cat-furniture-chest",
+          "name": "Wooden chest",
+          "x": 5.2,
+          "y": 0.55,
+          "z": 0,
+          "angle": 0,
+          "w": 0.85,
+          "d": 0.45,
+          "h": 0.53
+        },
+        {
+          "kind": "obstacle",
+          "id": "observatory-dresser-6",
+          "catalogId": "cat-furniture-dresser",
+          "name": "Chest of drawers",
+          "x": 7.5,
+          "y": 2.45,
+          "z": 0,
+          "angle": 90,
+          "w": 1.02,
+          "d": 0.48,
+          "h": 0.9
+        },
+        {
+          "kind": "obstacle",
+          "id": "meridian-7",
+          "catalogId": "cat-star-chart",
+          "name": "Meridian star chart",
+          "x": 3.7,
+          "y": 0.065,
+          "z": 1.38,
+          "w": 1.8,
+          "d": 0.055,
+          "h": 1.05,
+          "angle": 0
+        },
+        {
+          "kind": "obstacle",
+          "id": "meridian-8",
+          "catalogId": "cat-book-stack",
+          "name": "Observation journals",
+          "x": 5.2,
+          "y": 2.7,
+          "z": 0.76,
+          "w": 0.36,
+          "d": 0.25,
+          "h": 0.18,
+          "angle": 0
+        },
+        {
+          "kind": "obstacle",
+          "id": "meridian-9",
+          "catalogId": "cat-book-stack",
+          "name": "Field notebooks",
+          "x": 7.47,
+          "y": 2.45,
+          "z": 0.91,
+          "w": 0.36,
+          "d": 0.25,
+          "h": 0.18,
+          "angle": 0
+        }
+      ],
+      "door": {
+        "offset": 6.7,
+        "width": 1.1,
+        "height": 2.1,
+        "wall": "south",
+        "depth": 1.1
+      },
+      "emergencyExit": {
+        "offset": 6.7,
+        "width": 1.1,
+        "height": 2.1,
+        "id": "demo-north-opening",
+        "name": "North opening",
+        "wall": "north",
+        "clearanceDepth": 1.1,
+        "illuminatedSign": true,
+        "failSafeUnlocked": true
+      },
+      "ray": {
+        "x": 1,
+        "y": 1.5,
+        "z": 1,
+        "angle": 0,
+        "limit": 8,
+        "check3dZ": true,
+        "blockByObstacles": true
+      },
+      "zones": {
+        "ax": 3,
+        "ay": 3,
+        "bx": 3,
+        "by": 4.4,
+        "cx": 0.3,
+        "cy": 0.3,
+        "r": 0.2,
+        "count": "2"
+      },
+      "rule": {
+        "mode": "sequence",
+        "order": "AB",
+        "req": 2
+      },
+      "puzzleState": {
+        "attempts": 0,
+        "active": false
+      },
+      "idea": {
+        "titleDe": "Das Meridiansignal",
+        "titleEn": "The meridian signal",
+        "theme": "observatory",
+        "textDe": "Tippe auf den Lichtsender im Raum oder wähle „Testimpuls“. Der Spiegel lenkt das Licht zuerst zu Empfänger A und dann zu B. Beide öffnen zusammen das Schloss.",
+        "textEn": "Tap the light emitter in the room or choose Test Pulse. The mirror guides the light to receiver A, then B. Together they release the lock.",
+        "hintDe": "Signalwege und Abhängigkeiten im Prüfbericht prüfen.",
+        "hintEn": "Inspect signal paths and dependencies in the verification report.",
+        "ahaEffectDe": "CAD-Geometrie und Schaltlogik werden deterministisch berechnet.",
+        "ahaEffectEn": "CAD geometry and circuit logic are computed deterministically.",
+        "metaDe": "Herstellerneutrales Demo-Modell.",
+        "metaEn": "Vendor-neutral demo model."
+      },
+      "experienceDesign": {
+        "version": "1.0.0",
+        "maxPowerW": 120,
+        "modules": [
+          {
+            "id": "optical-source",
+            "version": "1.0.0"
+          },
+          {
+            "id": "planar-mirror",
+            "version": "1.0.0"
+          },
+          {
+            "id": "optical-receiver",
+            "version": "1.0.0"
+          },
+          {
+            "id": "control-relay",
+            "version": "1.0.0"
+          },
+          {
+            "id": "status-indicator",
+            "version": "1.0.0"
+          },
+          {
+            "id": "puzzle-lock",
+            "version": "1.0.0"
+          }
+        ]
+      },
+      "commissioningCircuit": {
+        "nodes": [
+          {
+            "id": "receiver-a",
+            "kind": "signal",
+            "label": "Receiver A",
+            "detector": "A"
+          },
+          {
+            "id": "receiver-b",
+            "kind": "signal",
+            "label": "Receiver B",
+            "detector": "B"
+          },
+          {
+            "id": "control-relay",
+            "kind": "relay",
+            "label": "Control relay",
+            "mode": "all"
+          },
+          {
+            "id": "status-indicator",
+            "kind": "indicator",
+            "label": "Status indicator"
+          },
+          {
+            "id": "puzzle-lock",
+            "kind": "lock",
+            "label": "Puzzle container lock"
+          }
+        ],
+        "edges": [
+          {
+            "from": "receiver-a",
+            "to": "control-relay"
+          },
+          {
+            "from": "receiver-b",
+            "to": "control-relay"
+          },
+          {
+            "from": "control-relay",
+            "to": "status-indicator"
+          },
+          {
+            "from": "control-relay",
+            "to": "puzzle-lock"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.5.0",
+  "worldRooms": [
+    {
+      "id": "verification-lab",
+      "title": "Verification Lab",
+      "w": 8,
+      "d": 6,
+      "h": 3,
+      "theme": "lab",
+      "modules": [
+        {
+          "kind": "module",
+          "id": "mirror-1",
+          "type": "mirror",
+          "catalogId": "cat-mirror-precision",
+          "name": "M1 Plane mirror",
+          "x": 3,
+          "y": 1.5,
+          "z": 0,
+          "w": 1.15,
+          "d": 0.15,
+          "h": 2,
+          "angle": 45,
+          "evidenceGrade": "Schätzung"
+        }
+      ],
+      "obstacles": [
+        {
+          "kind": "obstacle",
+          "id": "bench-1",
+          "catalogId": "cat-obstacle-wall",
+          "name": "Movable cabinet",
+          "x": 7,
+          "y": 3,
+          "z": 0,
+          "w": 1.2,
+          "d": 0.8,
+          "h": 1.8,
+          "angle": 0,
+          "evidenceGrade": "Schätzung"
+        }
+      ],
+      "door": {
+        "wall": "south",
+        "offset": 6.5,
+        "width": 1.1,
+        "height": 2.1,
+        "depth": 1.1
+      },
+      "emergencyExit": {
+        "id": "exit-north",
+        "name": "North exit",
+        "wall": "north",
+        "offset": 6.5,
+        "width": 1.1,
+        "height": 2.1,
+        "clearanceDepth": 1.1,
+        "illuminatedSign": true,
+        "failSafeUnlocked": true
+      },
+      "ray": {
+        "x": 1,
+        "y": 1.5,
+        "z": 1,
+        "angle": 0,
+        "limit": 8,
+        "check3dZ": true,
+        "blockByObstacles": true
+      },
+      "zones": {
+        "ax": 3,
+        "ay": 3,
+        "bx": 3,
+        "by": 4.4,
+        "cx": 5,
+        "cy": 4.5,
+        "r": 0.2,
+        "count": "2"
+      },
+      "rule": {
+        "mode": "sequence",
+        "order": "AB",
+        "req": 2
+      },
+      "puzzleState": {
+        "step": 0,
+        "attempts": 0,
+        "active": false
+      },
+      "idea": {
+        "titleDe": "Optisches Prüfprojekt",
+        "titleEn": "Optical verification project",
+        "theme": "lab",
+        "textDe": "Ein virtueller Lichtstrahl aktiviert die Sensoren A und B in dieser Reihenfolge.",
+        "textEn": "One virtual ray activates sensors A and B in order.",
+        "hintDe": "Quellposition und Spiegelwinkel prüfen.",
+        "hintEn": "Check source position and mirror angle.",
+        "ahaEffectDe": "Der Strahlweg und beide Sensorabstände sind berechnet.",
+        "ahaEffectEn": "The ray path and both sensor distances are calculated.",
+        "metaDe": "Synthetische Prüfanordnung",
+        "metaEn": "Synthetic verification layout"
+      }
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+.commissioning-panel {
+  min-width: 0;
+  scroll-margin: 12px;
+}
+
+.commissioning-panel h3,
+.commissioning-panel h4 {
+  color: var(--text);
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.commissioning-panel h3 { font-size: 14px; }
+.commissioning-panel h4 { font-size: 12px; }
+
+.commissioning-heading,
+.commissioning-inspector-header,
+.commissioning-detectors {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.commissioning-heading,
+.commissioning-inspector-header { justify-content: space-between; }
+
+.commissioning-note {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.commissioning-heading + .commissioning-note { margin-top: 5px; }
+
+.commissioning-status {
+  margin-top: 8px;
+  color: var(--warn);
+  font-size: 12px;
+}
+
+.commissioning-status:empty { display: none; }
+
+.commissioning-lock-count,
+.commissioning-detector,
+.commissioning-inspector-header output {
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  padding: 2px 6px;
+  color: var(--text-secondary);
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.commissioning-panel [data-active="true"].commissioning-lock-count,
+.commissioning-panel [data-active="true"].commissioning-detector,
+.commissioning-inspector-header [data-active="true"] {
+  color: #7de9bc;
+  border-color: #336e5b;
+  background: #183a33;
+}
+
+.commissioning-detectors { margin: 10px 0 7px; }
+.commissioning-detector { font-family: ui-monospace, monospace; }
+
+.commissioning-stage {
+  overflow: auto;
+  max-height: 345px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background-color: #101620;
+  background-image:
+    linear-gradient(#243044 1px, transparent 1px),
+    linear-gradient(90deg, #243044 1px, transparent 1px);
+  background-size: 16px 16px;
+  scrollbar-color: #47566c #141b28;
+}
+
+.commissioning-stage:focus-visible,
+.commissioning-panel button:focus-visible,
+.commissioning-panel summary:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: -2px;
+}
+
+.commissioning-empty {
+  min-height: 110px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 8px;
+  padding: 12px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  text-align: center;
+}
+
+.commissioning-board {
+  position: relative;
+  margin-inline: auto;
+}
+
+.commissioning-paths {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.commissioning-paths path {
+  stroke: #7a8ca5;
+  stroke-width: 1.5;
+  stroke-dasharray: 3 2;
+  fill: none;
+}
+
+.commissioning-paths path[data-active="true"] {
+  stroke: #64ddb0;
+  stroke-width: 2;
+  stroke-dasharray: none;
+}
+
+.commissioning-node {
+  --commissioning-kind: #8eb7f2;
+  position: absolute;
+  display: grid;
+  grid-template-rows: 13px 17px 13px;
+  place-content: center stretch;
+  gap: 1px;
+  width: 116px;
+  height: 68px;
+  padding: 6px 8px;
+  border: 1px solid #475974;
+  border-radius: 6px;
+  background: #192336;
+  color: var(--text);
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+}
+
+.commissioning-node[data-kind="signal"] { --commissioning-kind: #83c7f9; }
+.commissioning-node[data-kind="relay"] { --commissioning-kind: #c0a6fc; }
+.commissioning-node[data-kind="indicator"] { --commissioning-kind: #f1d18f; }
+.commissioning-node[data-kind="lock"] { --commissioning-kind: #ffada1; }
+
+.commissioning-node:hover,
+.commissioning-node[aria-pressed="true"] {
+  border-color: var(--commissioning-kind);
+  background: #22324a;
+}
+
+.commissioning-node[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1px var(--commissioning-kind);
+}
+
+.commissioning-node::before,
+.commissioning-node::after {
+  position: absolute;
+  left: calc(50% - 3px);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: 1px solid #a9bdd6;
+  background: #253953;
+  pointer-events: none;
+}
+
+.commissioning-node[data-has-input="true"]::before {
+  content: "";
+  top: -4px;
+}
+
+.commissioning-node[data-has-output="true"]::after {
+  content: "";
+  bottom: -4px;
+}
+
+.commissioning-node[data-active="true"]::after {
+  border-color: #64ddb0;
+  background: #64ddb0;
+}
+
+.commissioning-node-kind,
+.commissioning-node-output,
+.commissioning-node strong {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.commissioning-node-kind,
+.commissioning-node-output {
+  font-size: 10px;
+  line-height: 13px;
+}
+
+.commissioning-node-kind { color: var(--commissioning-kind); }
+
+.commissioning-node strong {
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 17px;
+}
+
+.commissioning-node-output { color: var(--text-secondary); }
+.commissioning-node[data-active="true"] .commissioning-node-output { color: #8be9bf; }
+
+.commissioning-add,
+.commissioning-connect {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.commissioning-add {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+}
+
+.commissioning-connect { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.commissioning-connect button { grid-column: 1 / -1; }
+
+.commissioning-panel label {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.commissioning-panel select,
+.commissioning-panel input {
+  width: 100%;
+  min-width: 0;
+  min-height: 29px;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  padding: 3px 6px;
+  background: var(--panel-elevated);
+  color: var(--text);
+  font: inherit;
+}
+
+.commissioning-panel .btn {
+  min-height: 29px;
+  padding: 4px 7px;
+  text-align: left;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+.commissioning-panel .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.commissioning-inspector {
+  margin-top: 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 8px;
+  background: var(--panel-elevated);
+}
+
+.commissioning-inspector form {
+  display: grid;
+  gap: 6px;
+  margin-top: 7px;
+}
+
+.commissioning-inspector-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.commissioning-remove { color: #ffb9ae; }
+.commissioning-wiring { margin-top: 9px; }
+
+.commissioning-wiring summary {
+  padding: 5px 0;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.commissioning-wiring summary span {
+  padding-left: 5px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.commissioning-wire-list {
+  list-style: none;
+  max-height: 155px;
+  overflow-y: auto;
+}
+
+.commissioning-wire-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 3px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 11px;
+}
+
+.commissioning-wire-list span { overflow-wrap: anywhere; }
+.commissioning-wire-list button { flex-shrink: 0; }
+.commissioning-reset { margin-top: 8px; }

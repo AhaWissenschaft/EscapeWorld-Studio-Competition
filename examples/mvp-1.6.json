@@ -1,0 +1,149 @@
+{
+  "schema": "escape-world-studio-1.6",
+  "room": {
+    "w": 8,
+    "d": 6,
+    "h": 3
+  },
+  "modules": [
+    {
+      "kind": "module",
+      "id": "mirror-demo",
+      "type": "mirror",
+      "name": "Planspiegel 1",
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "w": 2,
+      "d": 0.15,
+      "h": 2,
+      "angle": 90
+    }
+  ],
+  "obstacles": [],
+  "raySource": {
+    "x": 1,
+    "y": 3,
+    "z": 1,
+    "angle": 0,
+    "limit": 8,
+    "check3dZ": false,
+    "blockByObstacles": true
+  },
+  "opticalTrace": {
+    "valid": true,
+    "termination": "room-boundary",
+    "path": [
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 0,
+        "y": 2.9999999999999996
+      }
+    ],
+    "hits": [
+      {
+        "mirrorIndex": 0,
+        "mirrorName": "Planspiegel 1",
+        "x": 4,
+        "y": 3,
+        "incomingDeg": 0,
+        "reflectionDeg": 0,
+        "rayIncomingDeg": 0,
+        "outgoingDeg": -180
+      }
+    ]
+  },
+  "detectorZones": [
+    {
+      "id": "A",
+      "x": 1.5,
+      "y": 3,
+      "radius": 0.3
+    },
+    {
+      "id": "B",
+      "x": 3,
+      "y": 3,
+      "radius": 0.3
+    }
+  ],
+  "detectorCheck": {
+    "valid": true,
+    "results": [
+      {
+        "id": "A",
+        "hit": true,
+        "distance": 0,
+        "alongDistance": 0.5
+      },
+      {
+        "id": "B",
+        "hit": true,
+        "distance": 0,
+        "alongDistance": 2
+      }
+    ],
+    "hits": [
+      {
+        "id": "A",
+        "hit": true,
+        "distance": 0,
+        "alongDistance": 0.5
+      },
+      {
+        "id": "B",
+        "hit": true,
+        "distance": 0,
+        "alongDistance": 2
+      }
+    ]
+  },
+  "puzzleRule": {
+    "mode": "sequence",
+    "order": [
+      "A",
+      "B"
+    ],
+    "requiredConsecutiveHits": 2,
+    "state": {
+      "step": 0,
+      "attempts": 0,
+      "active": false
+    },
+    "eventLog": []
+  },
+  "opticalMirrors": [
+    {
+      "moduleIndex": 0,
+      "id": "mirror-demo",
+      "name": "Planspiegel 1",
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "h": 2,
+      "length": 2,
+      "angle": 90
+    }
+  ],
+  "door": {
+    "wall": "north",
+    "offset": 4,
+    "width": 0.9,
+    "height": 2,
+    "depth": 0.8
+  },
+  "clearanceMargin": 0,
+  "checks_scope": "rectangular room, axis-aligned module and obstacle bounding boxes, optional maintenance clearance, user-defined door approach strip and 2D/3D ray-obstacle clipping",
+  "assumptions": [
+    "Room is rectangular and level.",
+    "Module and obstacle dimensions are user-entered placeholders.",
+    "Optics are ideal ray geometry only; pulse animation represents path length, not speed-of-light timing."
+  ]
+}

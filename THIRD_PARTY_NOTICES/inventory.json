@@ -1,0 +1,1281 @@
+[
+  {
+    "name": "@dimforge/rapier3d-compat",
+    "version": "0.12.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_dimforge_rapier3d-compat_0.12.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@dimforge/rapier3d-simd-compat",
+    "version": "0.19.3",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@esbuild/win32-x64",
+    "version": "0.28.2",
+    "declaredLicense": "MIT",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/ai",
+    "version": "3.1.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/analytics",
+    "version": "0.10.26",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/analytics-compat",
+    "version": "0.2.32",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/analytics-types",
+    "version": "0.8.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/app",
+    "version": "0.16.7",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/app-check",
+    "version": "0.13.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/app-check-compat",
+    "version": "0.4.8",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/app-check-interop-types",
+    "version": "0.3.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/app-check-types",
+    "version": "0.5.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/app-compat",
+    "version": "0.5.23",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/app-types",
+    "version": "0.9.6",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/auth",
+    "version": "1.13.11",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/auth-compat",
+    "version": "0.6.16",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/auth-interop-types",
+    "version": "0.2.6",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/auth-types",
+    "version": "0.13.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/component",
+    "version": "0.7.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/crashlytics",
+    "version": "0.2.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/data-connect",
+    "version": "0.7.4",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/database",
+    "version": "1.1.6",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/database-compat",
+    "version": "2.1.8",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/database-types",
+    "version": "1.0.22",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/firestore",
+    "version": "4.20.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/firestore-compat",
+    "version": "0.4.18",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/firestore-types",
+    "version": "3.0.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/functions",
+    "version": "0.14.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/functions-compat",
+    "version": "0.5.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/functions-types",
+    "version": "0.6.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/installations",
+    "version": "0.6.24",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/installations-compat",
+    "version": "0.2.24",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/installations-types",
+    "version": "0.5.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/logger",
+    "version": "0.5.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/messaging",
+    "version": "0.13.3",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/messaging-compat",
+    "version": "0.2.30",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/messaging-interop-types",
+    "version": "0.2.6",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/performance",
+    "version": "0.7.14",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/performance-compat",
+    "version": "0.2.27",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/performance-types",
+    "version": "0.2.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/remote-config",
+    "version": "0.10.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/remote-config-compat",
+    "version": "0.2.31",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/remote-config-types",
+    "version": "0.5.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/storage",
+    "version": "0.14.6",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/storage-compat",
+    "version": "0.4.6",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/storage-types",
+    "version": "0.8.5",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/util",
+    "version": "1.15.3",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@firebase/webchannel-wrapper",
+    "version": "1.0.7",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@grpc/grpc-js",
+    "version": "1.9.16",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_grpc_grpc-js_1.9.16/LICENSE"
+    ]
+  },
+  {
+    "name": "@grpc/proto-loader",
+    "version": "0.7.15",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_grpc_proto-loader_0.7.15/LICENSE"
+    ]
+  },
+  {
+    "name": "@lit-labs/ssr-dom-shim",
+    "version": "1.6.0",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": []
+  },
+  {
+    "name": "@lit/reactive-element",
+    "version": "2.1.2",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_lit_reactive-element_2.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@mediapipe/tasks-audio",
+    "version": "0.10.35",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@mediapipe/tasks-vision",
+    "version": "0.10.35",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "@opentelemetry/api",
+    "version": "1.10.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_api_1.10.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/api-logs",
+    "version": "0.223.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_api-logs_0.223.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/browser-api",
+    "version": "0.1.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_browser-api_0.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/browser-instrumentation",
+    "version": "0.11.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_browser-instrumentation_0.11.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/core",
+    "version": "3.1.1",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_core_3.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/exporter-logs-otlp-http",
+    "version": "0.301.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_exporter-logs-otlp-http_0.301.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/exporter-trace-otlp-proto",
+    "version": "0.301.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_exporter-trace-otlp-proto_0.301.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/instrumentation",
+    "version": "0.301.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_instrumentation_0.301.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/instrumentation-document-load",
+    "version": "0.70.1",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_instrumentation-document-load_0.70.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/instrumentation-fetch",
+    "version": "0.301.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_instrumentation-fetch_0.301.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/instrumentation-xml-http-request",
+    "version": "0.301.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_instrumentation-xml-http-request_0.301.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/otlp-exporter-base",
+    "version": "0.301.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_otlp-exporter-base_0.301.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/otlp-transformer",
+    "version": "0.301.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_otlp-transformer_0.301.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/resources",
+    "version": "3.1.1",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_resources_3.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/sdk-logs",
+    "version": "3.1.1",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_sdk-logs_3.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/sdk-metrics",
+    "version": "3.1.1",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_sdk-metrics_3.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/sdk-trace",
+    "version": "3.1.1",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_sdk-trace_3.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/semantic-conventions",
+    "version": "1.45.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_semantic-conventions_1.45.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@opentelemetry/web-common",
+    "version": "0.301.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_opentelemetry_web-common_0.301.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@oxc-project/types",
+    "version": "0.156.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_oxc-project_types_0.156.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@pmndrs/msdfonts",
+    "version": "1.0.78",
+    "declaredLicense": "SEE LICENSE IN LICENSE",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_pmndrs_msdfonts_1.0.78/LICENSE"
+    ]
+  },
+  {
+    "name": "@pmndrs/uikit",
+    "version": "1.0.64",
+    "declaredLicense": "SEE LICENSE IN LICENSE",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_pmndrs_uikit_1.0.64/LICENSE"
+    ]
+  },
+  {
+    "name": "@pmndrs/uikit-pub-sub",
+    "version": "1.0.78",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_pmndrs_uikit-pub-sub_1.0.78/LICENSE"
+    ]
+  },
+  {
+    "name": "@preact/signals-core",
+    "version": "1.14.5",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_preact_signals-core_1.14.5/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/aspromise",
+    "version": "1.1.2",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_aspromise_1.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/base64",
+    "version": "1.1.2",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_base64_1.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/codegen",
+    "version": "2.0.5",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_codegen_2.0.5/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/eventemitter",
+    "version": "1.1.1",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_eventemitter_1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/fetch",
+    "version": "1.1.1",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_fetch_1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/float",
+    "version": "1.0.2",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_float_1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/path",
+    "version": "1.1.2",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_path_1.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/pool",
+    "version": "1.1.0",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_pool_1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@protobufjs/utf8",
+    "version": "1.1.2",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_protobufjs_utf8_1.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "@rolldown/binding-win32-x64-msvc",
+    "version": "1.2.19",
+    "declaredLicense": "MIT",
+    "noticeFiles": []
+  },
+  {
+    "name": "@rolldown/pluginutils",
+    "version": "1.1.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_rolldown_pluginutils_1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@sparkjsdev/spark",
+    "version": "2.4.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_sparkjsdev_spark_2.4.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@tweenjs/tween.js",
+    "version": "23.1.3",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_tweenjs_tween.js_23.1.3/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/dom-speech-recognition",
+    "version": "0.0.7",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_types_dom-speech-recognition_0.0.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/node",
+    "version": "25.9.9",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_types_node_25.9.9/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/stats.js",
+    "version": "0.17.4",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_types_stats.js_0.17.4/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/three",
+    "version": "0.186.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_types_three_0.186.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/trusted-types",
+    "version": "2.0.7",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_types_trusted-types_2.0.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/webxr",
+    "version": "0.5.24",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_types_webxr_0.5.24/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript/typescript-win32-x64",
+    "version": "7.0.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_typescript_typescript-win32-x64_7.0.2/LICENSE",
+      "THIRD_PARTY_NOTICES/_typescript_typescript-win32-x64_7.0.2/NOTICE.txt"
+    ]
+  },
+  {
+    "name": "@zappar/msdf-generator",
+    "version": "1.2.4",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/_zappar_msdf-generator_1.2.4/LICENSE"
+    ]
+  },
+  {
+    "name": "ansi-regex",
+    "version": "5.0.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/ansi-regex_5.0.1/license"
+    ]
+  },
+  {
+    "name": "ansi-styles",
+    "version": "4.3.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/ansi-styles_4.3.0/license"
+    ]
+  },
+  {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/bidi-js_1.1.0/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "cjs-module-lexer",
+    "version": "2.3.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/cjs-module-lexer_2.3.0/LICENSE"
+    ]
+  },
+  {
+    "name": "cliui",
+    "version": "8.0.1",
+    "declaredLicense": "ISC",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/cliui_8.0.1/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "color-convert",
+    "version": "2.0.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/color-convert_2.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "color-name",
+    "version": "1.1.4",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/color-name_1.1.4/LICENSE"
+    ]
+  },
+  {
+    "name": "comlink",
+    "version": "4.4.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/comlink_4.4.2/LICENSE"
+    ]
+  },
+  {
+    "name": "debug",
+    "version": "4.4.3",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/debug_4.4.3/LICENSE"
+    ]
+  },
+  {
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/detect-libc_2.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "emoji-regex",
+    "version": "8.0.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": []
+  },
+  {
+    "name": "es-module-lexer",
+    "version": "3.0.5",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/es-module-lexer_3.0.5/LICENSE"
+    ]
+  },
+  {
+    "name": "esbuild",
+    "version": "0.28.2",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/esbuild_0.28.2/LICENSE.md"
+    ]
+  },
+  {
+    "name": "escalade",
+    "version": "3.2.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/escalade_3.2.0/license"
+    ]
+  },
+  {
+    "name": "faye-websocket",
+    "version": "0.11.4",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/faye-websocket_0.11.4/LICENSE.md"
+    ]
+  },
+  {
+    "name": "fdir",
+    "version": "6.5.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/fdir_6.5.0/LICENSE"
+    ]
+  },
+  {
+    "name": "fflate",
+    "version": "0.8.3",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/fflate_0.8.3/LICENSE"
+    ]
+  },
+  {
+    "name": "firebase",
+    "version": "13.4.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": []
+  },
+  {
+    "name": "get-caller-file",
+    "version": "2.0.5",
+    "declaredLicense": "ISC",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/get-caller-file_2.0.5/LICENSE.md"
+    ]
+  },
+  {
+    "name": "http-parser-js",
+    "version": "0.5.10",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/http-parser-js_0.5.10/LICENSE.md"
+    ]
+  },
+  {
+    "name": "idb",
+    "version": "7.1.1",
+    "declaredLicense": "ISC",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/idb_7.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "import-in-the-middle",
+    "version": "3.6.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/import-in-the-middle_3.6.0/LICENSE",
+      "THIRD_PARTY_NOTICES/import-in-the-middle_3.6.0/NOTICE"
+    ]
+  },
+  {
+    "name": "is-fullwidth-code-point",
+    "version": "3.0.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/is-fullwidth-code-point_3.0.0/license"
+    ]
+  },
+  {
+    "name": "lightningcss",
+    "version": "1.33.0",
+    "declaredLicense": "MPL-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/lightningcss_1.33.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.33.0",
+    "declaredLicense": "MPL-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/lightningcss-win32-x64-msvc_1.33.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lit",
+    "version": "3.3.3",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/lit_3.3.3/LICENSE"
+    ]
+  },
+  {
+    "name": "lit-element",
+    "version": "4.2.2",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/lit-element_4.2.2/LICENSE"
+    ]
+  },
+  {
+    "name": "lit-html",
+    "version": "3.3.3",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/lit-html_3.3.3/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.camelcase",
+    "version": "4.3.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/lodash.camelcase_4.3.0/LICENSE"
+    ]
+  },
+  {
+    "name": "long",
+    "version": "5.3.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/long_5.3.2/LICENSE"
+    ]
+  },
+  {
+    "name": "meshoptimizer",
+    "version": "1.1.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/meshoptimizer_1.1.1/LICENSE.md"
+    ]
+  },
+  {
+    "name": "module-details-from-path",
+    "version": "1.0.4",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/module-details-from-path_1.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "ms",
+    "version": "2.1.3",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/ms_2.1.3/license.md"
+    ]
+  },
+  {
+    "name": "nanoid",
+    "version": "3.3.20",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/nanoid_3.3.20/LICENSE"
+    ]
+  },
+  {
+    "name": "openai",
+    "version": "6.49.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/openai_6.49.0/LICENSE"
+    ]
+  },
+  {
+    "name": "picocolors",
+    "version": "1.1.1",
+    "declaredLicense": "ISC",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/picocolors_1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "picomatch",
+    "version": "4.0.7",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/picomatch_4.0.7/LICENSE"
+    ]
+  },
+  {
+    "name": "postcss",
+    "version": "8.5.33",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/postcss_8.5.33/LICENSE"
+    ]
+  },
+  {
+    "name": "protobufjs",
+    "version": "7.6.6",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/protobufjs_7.6.6/LICENSE"
+    ]
+  },
+  {
+    "name": "re2js",
+    "version": "2.10.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/re2js_2.10.0/LICENSE"
+    ]
+  },
+  {
+    "name": "require-directory",
+    "version": "2.1.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/require-directory_2.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "require-from-string",
+    "version": "2.0.2",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/require-from-string_2.0.2/license"
+    ]
+  },
+  {
+    "name": "require-in-the-middle",
+    "version": "8.0.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/require-in-the-middle_8.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "rolldown",
+    "version": "1.2.19",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/rolldown_1.2.19/LICENSE"
+    ]
+  },
+  {
+    "name": "safe-buffer",
+    "version": "5.2.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/safe-buffer_5.2.1/LICENSE"
+    ]
+  },
+  {
+    "name": "source-map-js",
+    "version": "1.2.4",
+    "declaredLicense": "BSD-3-Clause",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/source-map-js_1.2.4/LICENSE"
+    ]
+  },
+  {
+    "name": "string-width",
+    "version": "4.2.3",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/string-width_4.2.3/license"
+    ]
+  },
+  {
+    "name": "strip-ansi",
+    "version": "6.0.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/strip-ansi_6.0.1/license"
+    ]
+  },
+  {
+    "name": "three",
+    "version": "0.186.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/three_0.186.1/LICENSE"
+    ]
+  },
+  {
+    "name": "three-mesh-bvh",
+    "version": "0.9.18",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/three-mesh-bvh_0.9.18/LICENSE"
+    ]
+  },
+  {
+    "name": "three-pathfinding",
+    "version": "1.3.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/three-pathfinding_1.3.0/LICENSE"
+    ]
+  },
+  {
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/tinyglobby_0.2.17/LICENSE"
+    ]
+  },
+  {
+    "name": "troika-three-text",
+    "version": "0.52.5",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/troika-three-text_0.52.5/LICENSE"
+    ]
+  },
+  {
+    "name": "troika-three-utils",
+    "version": "0.52.5",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/troika-three-utils_0.52.5/LICENSE"
+    ]
+  },
+  {
+    "name": "troika-types",
+    "version": "0.0.6",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/troika-types_0.0.6/LICENSE"
+    ]
+  },
+  {
+    "name": "troika-worker-utils",
+    "version": "0.52.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/troika-worker-utils_0.52.0/LICENSE"
+    ]
+  },
+  {
+    "name": "tslib",
+    "version": "2.9.1",
+    "declaredLicense": "0BSD",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/tslib_2.9.1/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "tsx",
+    "version": "4.23.15",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/tsx_4.23.15/LICENSE"
+    ]
+  },
+  {
+    "name": "typescript",
+    "version": "7.0.2",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/typescript_7.0.2/LICENSE",
+      "THIRD_PARTY_NOTICES/typescript_7.0.2/NOTICE.txt"
+    ]
+  },
+  {
+    "name": "undici-types",
+    "version": "7.24.6",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/undici-types_7.24.6/LICENSE"
+    ]
+  },
+  {
+    "name": "vite",
+    "version": "8.3.8",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/vite_8.3.8/LICENSE.md"
+    ]
+  },
+  {
+    "name": "vscode-jsonrpc",
+    "version": "9.0.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/vscode-jsonrpc_9.0.0/License.txt"
+    ]
+  },
+  {
+    "name": "web-vitals",
+    "version": "4.2.4",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/web-vitals_4.2.4/LICENSE"
+    ]
+  },
+  {
+    "name": "web-vitals",
+    "version": "6.2.3",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/web-vitals_6.2.3/LICENSE"
+    ]
+  },
+  {
+    "name": "webgl-sdf-generator",
+    "version": "1.1.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/webgl-sdf-generator_1.1.1/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "websocket-driver",
+    "version": "0.8.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/websocket-driver_0.8.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "websocket-extensions",
+    "version": "0.2.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/websocket-extensions_0.2.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "wrap-ansi",
+    "version": "7.0.0",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/wrap-ansi_7.0.0/license"
+    ]
+  },
+  {
+    "name": "xrblocks",
+    "version": "0.24.0",
+    "declaredLicense": "Apache-2.0",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/xrblocks_0.24.0/LICENSE"
+    ]
+  },
+  {
+    "name": "y18n",
+    "version": "5.0.8",
+    "declaredLicense": "ISC",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/y18n_5.0.8/LICENSE"
+    ]
+  },
+  {
+    "name": "yargs",
+    "version": "17.7.3",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/yargs_17.7.3/LICENSE"
+    ]
+  },
+  {
+    "name": "yargs-parser",
+    "version": "21.1.1",
+    "declaredLicense": "ISC",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/yargs-parser_21.1.1/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "yoga-layout",
+    "version": "3.2.1",
+    "declaredLicense": "MIT",
+    "noticeFiles": []
+  },
+  {
+    "name": "zod",
+    "version": "4.6.7",
+    "declaredLicense": "MIT",
+    "noticeFiles": [
+      "THIRD_PARTY_NOTICES/zod_4.6.7/LICENSE"
+    ]
+  }
+]
