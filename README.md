@@ -29,7 +29,7 @@ For a private build with an approved Firebase web configuration, use `python rel
 
 ## Provenance and limits
 
-This project extends Experimentierstudio MVP 1.6 and earlier EscapeWorld work. The competition-period additions include responsive workspaces, optional Firebase AI Logic, MVP import, pulse timeline and 3D interaction fixes. Third-party notices are collected under `THIRD_PARTY_NOTICES/`; verify distribution obligations and ownership before publication. Generic WebXR hand models include their own upstream notice. Aethelgard artwork is not included.
+EscapeWorld Studio originated from an early experimental prototype personally developed by the project owner with Google AI Studio. The owner estimates that more than 90% of the current application was developed during the hackathon period. This percentage is an estimate. The contest-period work includes Firebase AI Logic integration, responsive workspaces, MVP 1.6 import, the pulse timeline, visitor mode, circuit-controlled exits, and the guided first-room flow. The competition-period additions include responsive workspaces, optional Firebase AI Logic, MVP import, pulse timeline and 3D interaction fixes. Third-party notices are collected under `THIRD_PARTY_NOTICES/`; verify distribution obligations and ownership before publication. Generic WebXR hand models include their own upstream notice. Aethelgard artwork is not included.
 
 This archive is a private review candidate. Public release and submission require the owner's personal approval and completion of the rights review.
 
